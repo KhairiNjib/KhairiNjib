@@ -7,9 +7,9 @@ Saya berantusias dalam mempelajari Seputar Teknologi Informasi khususnya pada bi
 Jika kamu tertarik untuk berkenalan dengan saya, silakan ikuti akun   [LinkedIn](https://www.linkedin.com/in/rasya-khairi-najib-110425316/) saya ya.
 
 <p align="left">
-<a href="https://github.com/OurangIlang">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=OurangIlang&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="200em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=OurangIlang&layout=compact&theme=algolia&langs_count=7"/>
+<a href="https://github.com/KhairiNjib">
+  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=KhairiNjib&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
+  <img height="200em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=KhairiNjib&layout=compact&theme=algolia&langs_count=7"/>
 </a>
 </p>
 
