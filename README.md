@@ -23,7 +23,6 @@ Jika kamu tertarik untuk berkenalan dengan saya, silakan ikuti akun   [LinkedIn]
 
 <p align="left">
   <a href="https://github.com/KhairiNjib">
-    <img height="180" src="./profile/stats.svg" alt="GitHub Stats"/>
     <img height="180" src="./profile/top-langs.svg" alt="Top Languages"/>
   </a>
 </p>
