@@ -11,11 +11,6 @@ Alongside my academic studies, I'm developing interests in **Data Analytics and 
 - **Software Development:** Building applications and information systems.
 - **Data Analytics & Machine Learning:** Exploring predictive modeling, computer vision, and intelligent systems for industrial applications.
 
-## Technologies & Tools
-
-**Programming:** Python, SQL, Java, PHP
-**Frameworks & Tools:** OpenCV, Streamlit, MariaDB, Docker, ONNX
-
 ---
 
 *Building information systems and exploring data-driven solutions for industrial applications.*
@@ -26,10 +21,12 @@ Jika kamu tertarik untuk berkenalan dengan saya, silakan ikuti akun   [LinkedIn]
 
 ## GitHub Statistics
 
-<p align="center">
+## GitHub Statistics
+
+<p align="left">
   <a href="https://github.com/KhairiNjib">
-    <img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api?username=KhairiNjib&show_icons=true&theme=algolia&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-    <img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=KhairiNjib&layout=compact&theme=algolia&langs_count=7" alt="Top Languages" />
+    <img height="180" src="https://github-readme-stats.vercel.app/api?username=KhairiNjib&show_icons=true&theme=algolia&include_all_commits=true" alt="GitHub Stats"/>
+    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KhairiNjib&layout=compact&theme=algolia&langs_count=7" alt="Top Languages"/>
   </a>
 </p>
 
