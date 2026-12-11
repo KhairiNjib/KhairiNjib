@@ -21,12 +21,10 @@ Jika kamu tertarik untuk berkenalan dengan saya, silakan ikuti akun   [LinkedIn]
 
 ## GitHub Statistics
 
-## GitHub Statistics
-
 <p align="left">
   <a href="https://github.com/KhairiNjib">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=OurangIlang&show_icons=true&theme=algolia&include_all_commits=true" alt="GitHub Stats"/>
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OurangIlangb&layout=compact&theme=algolia&langs_count=7" alt="Top Languages"/>
+    <img height="180" src="https://github-readme-stats.vercel.app/api?username=KhairiNjib&show_icons=true&theme=algolia&include_all_commits=true" alt="GitHub Stats"/>
+    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KhairiNjib&layout=compact&theme=algolia&langs_count=7" alt="Top Languages"/>
   </a>
 </p>
 
