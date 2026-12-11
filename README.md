@@ -4,7 +4,6 @@ I'm an Applied Bachelor's student in **Automotive Industrial Information Systems
 My academic background focuses on applying information technology to business and operational processes in the automotive and manufacturing industries, particularly in information systems development, enterprise systems, and database management.
 Alongside my academic studies, I'm developing interests in **Data Analytics and Machine Learning**, exploring how data driven technologies can address practical challenges in industrial environments.
 
----
 
 ## Areas of Interest
 
@@ -19,7 +18,7 @@ Alongside my academic studies, I'm developing interests in **Data Analytics and 
 
 Jika kamu tertarik untuk berkenalan dengan saya, silakan ikuti akun   [LinkedIn](https://www.linkedin.com/in/rasya-khairi-najib-110425316/) saya ya...
 
----
+
 
 ## GitHub Statistics
 
