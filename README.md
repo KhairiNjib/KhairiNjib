@@ -2,22 +2,24 @@
 
 I'm an Applied Bachelor's student in **Automotive Industrial Information Systems (Sistem Informasi Industri Otomotif)** at **Politeknik STMI Jakarta**.
 My academic background focuses on applying information technology to business and operational processes in the automotive and manufacturing industries, particularly in information systems development, enterprise systems, and database management.
-Alongside my academic studies, I'm developing interests in **Data Analytics and Machine Learning**, exploring how data-driven technologies can address practical challenges in industrial environments.
-
-## Areas of Interest
-
-- **Information Systems:** Systems analysis and design, enterprise systems, and business process integration.
-- **Database & Data Engineering:** Database management, data processing, and information infrastructure.
-- **Software Development:** Building applications and information systems.
-- **Data Analytics & Machine Learning:** Exploring predictive modeling, computer vision, and intelligent systems for industrial applications.
+Alongside my academic studies, I'm developing interests in **Data Analytics and Machine Learning**, exploring how data driven technologies can address practical challenges in industrial environments.
 
 ---
 
-*Building information systems and exploring data-driven solutions for industrial applications.*
+## Areas of Interest
 
-Jika kamu tertarik untuk berkenalan dengan saya, silakan ikuti akun   [LinkedIn](https://www.linkedin.com/in/rasya-khairi-najib-110425316/) saya ya.
+- **Information Systems:** Systems analysis and design, enterprise systems, and business process integration
+- **Database & Data Engineering:** Database management, data processing, and information infrastructure
+- **Software Development:** Building applications and information systems
+- **Data Analytics & Machine Learning:** Exploring predictive modeling, computer vision, and intelligent systems for industrial applications
 
+---
 
+*Building information systems and exploring data-driven solutions for industrial applications*
+
+Jika kamu tertarik untuk berkenalan dengan saya, silakan ikuti akun   [LinkedIn](https://www.linkedin.com/in/rasya-khairi-najib-110425316/) saya ya...
+
+---
 
 ## GitHub Statistics
 
